@@ -5,7 +5,7 @@
 <a href="README_ALTERNATIVES/README_EXTRA.md"><img src="assets/badge-style-extra.svg" alt="Extra" height="28"></a>
 <a href="README_ALTERNATIVES/README_CLASSIC.md"><img src="assets/badge-style-classic.svg" alt="Classic" height="28"></a>
 <a href="README_ALTERNATIVES/README_FLAT_ALL_AZ.md"><img src="assets/badge-style-flat.svg" alt="Flat" height="28"></a>
-</p>
+</p>Tools
 
 <p align="center">
   <picture>
@@ -99,6 +99,8 @@ Claude Code is a CLI-based coding assistant from [Anthropic](https://www.anthrop
 > A workflow is a tightly coupled set of Claude Code-native resources that facilitate specific projects
 
 ### General
+
+- [arch-drive](https://github.com/weijiafu14/arch-drive) - Simpler alternative to Ralph mode. Three commands (/arch, /save, /loop) give Claude Code persistent project memory and infinite task stamina. Pure prompt engineering, zero infrastructure needed.
 
 - [AB Method](https://github.com/ayoubben18/ab-method) by [Ayoub Bensalah](https://github.com/ayoubben18) - A principled, spec-driven workflow that transforms large problems into focused, incremental missions using Claude Code's specialized sub agents. Includes slash-commands, sub agents, and specialized workflows designed for specific parts of the SDLC.
 - [Agentic Workflow Patterns](https://github.com/ThibautMelen/agentic-workflow-patterns) by [ThibautMelen](https://github.com/ThibautMelen) - A comprehensive and well-documented collection of agentic patterns from Anthropic docs, with colorful Mermaid diagrams and code examples for each pattern. Covers Subagent Orchestration, Progressive Skills, Parallel Tool Calling, Master-Clone Architecture, Wizard Workflows, and more. Also compatible with other providers.
